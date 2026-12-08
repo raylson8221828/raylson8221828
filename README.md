@@ -32,4 +32,6 @@
 ### 📬 Translation Support
 
 Maintaining an AOSP-based Custom ROM and looking for native **Brazilian Portuguese (pt-rBR)** support?  
-Feel free to open an issue or reach out — I'd be happy to help translate and maintain your ROM's localization!
+Feel free to reach out on Telegram — I'd be happy to help translate and maintain your ROM's localization!
+
+[![Telegram](https://img.shields.io/badge/Telegram-@steveyep-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/steveyep)

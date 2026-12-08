@@ -1,18 +1,18 @@
-### Olá, eu sou o Raylson! 👋 | Hi, I'm Raylson!
+### Hi there, I'm Raylson! 👋
 
-📱 Desenvolvedor Android & 🌐 Tradutor de Custom ROMs (PT-BR)  
-*Android App Developer & Custom ROM Brazilian Portuguese (pt-rBR) Translator*
-
----
-
-### 🚀 O que eu faço / What I Do
-
-- Desenvolvimento Android: Criação de aplicativos modernos com Kotlin, Jetpack Compose e Material Design 3 (Material You), focados em desempenho, design limpo e funcionamento offline-first.
-- **Tradução e Localização de ROMs (pt-rBR):** Tradução completa de menus, configurações e recursos XML (strings.xml, plurals.xml, arrays.xml) para Custom ROMs AOSP, mantendo a terminologia padrão do Android em Português do Brasil.
+📱 Android App Developer & 🌐 Custom ROM Translator (PT-BR)  
+*Building clean Material Design 3 apps & localizing AOSP-based ROMs into Brazilian Portuguese (pt-rBR)*
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas / Tech Stack
+### 🚀 What I Do
+
+- Android Development: Crafting modern Android applications using Kotlin, Jetpack Compose, and Material Design 3 (Material You), focused on smooth performance, clean UI, and offline-first architecture.
+- **Custom ROM Localization (pt-rBR):** Translating system menus, settings, and Android XML resources (strings.xml, plurals.xml, arrays.xml) for AOSP-based Custom ROMs, strictly following official Brazilian Portuguese Android terminology.
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
@@ -23,15 +23,13 @@
 
 ---
 
-### 🌍 Contribuições em Custom ROMs / ROM Translations
+### 🌍 Custom ROM Contributions
 
-- **Lunaris-AOSP (16.2):** Tradução de packages_apps_Settings para Português do Brasil (values-pt-rBR) — [PR #5](https://github.com/Lunaris-AOSP/packages_apps_Settings/pull/5)
+- **Lunaris-AOSP (16.2):** Added Brazilian Portuguese (values-pt-rBR) localization for packages_apps_Settings — [PR #5](https://github.com/Lunaris-AOSP/packages_apps_Settings/pull/5)
 
 ---
 
-### 📬 Suporte para Tradução / Translation Support
+### 📬 Translation Support
 
-Desenvolve ou mantém uma Custom ROM e quer suporte oficial em **Português do Brasil (pt-rBR)**?  
-Abra uma *Issue* ou entre em contato por aqui para colaborarmos!
-
-*Maintaining an AOSP-based ROM and need native Brazilian Portuguese (pt-rBR) localization? Feel free to reach out!*
+Maintaining an AOSP-based Custom ROM and looking for native **Brazilian Portuguese (pt-rBR)** support?  
+Feel free to open an issue or reach out — I'd be happy to help translate and maintain your ROM's localization!
